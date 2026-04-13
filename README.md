@@ -1,0 +1,1 @@
+Afacan yedi developer page
